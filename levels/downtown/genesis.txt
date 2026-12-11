@@ -1,0 +1,12 @@
+{{Time Trial
+|title = Genesis
+|difficulty = Tough
+|desc = Start of the [[Tutorial]]
+|bronze = 70.000
+|silver = 35.000
+|gold = 20.000
+|platinum = 12.500
+|image = Genisis.jpg
+|video = Genesis_Platinum_Medal_Route.mp4
+|video_note = Footage taken during [[Update Logs#1.73alpha|alpha 1.73]]
+}}

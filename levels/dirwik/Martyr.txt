@@ -1,0 +1,12 @@
+{{Time Trial
+|title = Martyr
+|difficulty = Tough
+|desc = Northwest corner of [[Dirwik]]
+|bronze = 35.000
+|silver = 30.000
+|gold = 20.000
+|platinum = 12.500
+|image = Martyr.png
+|video = Martyr_Platinum_Medal_Route.mp4
+|video_note = Footage taken during [[Update Logs#1.3alpha|alpha 1.3]]
+}}

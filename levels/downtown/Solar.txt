@@ -1,0 +1,12 @@
+{{Time Trial
+|title = Solar
+|difficulty = Advanced
+|desc = Southwest from the [[Tutorial]]
+|bronze = 40.000
+|silver = 32.000
+|gold = 25.000
+|platinum = 18.000
+|image = Solar.png
+|video = Solar_Platinum_Medal_Route.mp4
+|video_note = Footage taken during [[Update Logs#1.73alpha|alpha 1.73]]
+}}

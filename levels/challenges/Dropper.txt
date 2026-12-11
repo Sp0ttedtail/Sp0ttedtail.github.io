@@ -1,0 +1,10 @@
+{{Challenge
+|title = Dropper
+|difficulty = Moderate
+|checkpoints = 5
+|time = 18.000
+|reward = 2 {{Icon|Rank Star|19px}}
+|desc = '''Learn [[Movement#DROPDOWN|Dropdown]]''' <br> North from [[Apollo]]
+|image = Dropper.png
+|video = Dropper_-_Demo.mp4
+}}

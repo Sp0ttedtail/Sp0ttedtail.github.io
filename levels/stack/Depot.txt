@@ -1,0 +1,12 @@
+{{Time Trial
+|title = Depot
+|difficulty = Advanced
+|desc = North of the [[Checkpoints#First_Glance|First Glance checkpoint]]
+|bronze = 50.000
+|silver = 32.000
+|gold = 24.000
+|platinum = 19.500
+|image = Depot.png
+|video = Depot_Platinum_Medal_Route.mp4
+|video_note = Footage taken during [[Update_Logs#1.7alpha|alpha 1.7]]
+}}

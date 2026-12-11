@@ -1,0 +1,12 @@
+{{Time Trial
+|title = Riser
+|difficulty = Moderate
+|desc = Southeast corner of [[Downtown]]
+|bronze = 25.000
+|silver = 20.000
+|gold = 16.000
+|platinum = 10.750
+|image = Riser.png
+|video = Riser___Route.mp4
+|video_note = Footage taken during [[Update Logs#1.73alpha|alpha 1.73]]
+}}

@@ -1,0 +1,12 @@
+{{Challenge
+|title = The Art of Powerslide
+|difficulty = Basic
+|checkpoints = 3
+|time = 15.000
+|reward = 2 {{Icon|Rank Star|19px}}
+|desc = '''Learn [[Movement#POWERSLIDE|Powerslide]]''' <br> West from [[#Solar|Solar]]
+|image = The Art of Powerslide.png
+|video = The_Art_of_Powerslide_-_Demo.mp4
+|id = The_Art_of_Powerslide
+}}
+<!----

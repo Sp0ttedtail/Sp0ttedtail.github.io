@@ -1,0 +1,11 @@
+{{Challenge
+|title = Dash Training
+|difficulty = Basic
+|checkpoints = 3
+|time = 19.000
+|reward = 2 {{Icon|Rank Star|19px}}
+|desc = '''Learn [[Movement#DASH|Dash]]''' <br> Northeast from [[#Riser|Riser]]
+|image = Dash Training.png
+|video = Dash_Training_-_Demo.mp4
+|id = Dash_Training
+}}

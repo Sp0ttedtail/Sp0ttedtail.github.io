@@ -1,0 +1,13 @@
+{{Challenge
+|title = Wall Climb Boost
+|difficulty = Tough
+|checkpoints = 6
+|time = 53.000
+|reward = 5 {{Icon|Rank Star|19px}}
+|desc = '''Learn [[Movement#WALL_BOOST|Wall Boost]]''' <br> Southwest from [[#Advancement Beta|Advancement Beta]].
+|image = Wall Climb Boost.png
+|video = Wall_Climb_Boost_-_Demo.mp4
+|id = Wall_Climb_Boost
+|Rank Required: '''3'''
+|Restriction: '''[[Movement#WALL_CLIMB|Wall Climb]] disabled'''
+}}

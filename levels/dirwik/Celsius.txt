@@ -1,0 +1,14 @@
+{{Time Trial
+|title = Celsius
+|difficulty = Tough
+|desc = Northern side of [[Dirwik]]
+|bronze = 25.000
+|silver = 19.000
+|gold = 16.000
+|platinum = 12.000
+|image = Celsius.png
+|video = Celsius_Platinum_Medal_Route_1.6.mp4
+|video2 = Celsius_Platinum_Medal_Route_1.6_2.mp4
+|video_note = Route #1 <br> Footage taken during [[Update Logs#1.6alpha|alpha 1.6]]
+|video_note2 = Route #2 <br> Footage taken during [[Update Logs#1.6alpha|alpha 1.6]]
+}}

@@ -1,0 +1,13 @@
+{{Time Trial
+|title = Rust Belt
+|difficulty = Advanced
+|desc = On a building just west of the [[Checkpoints#Slant|Slant checkpoint]]
+|bronze = 35.000
+|silver = 28.000
+|gold = 22.000
+|platinum = 18.500
+|image = Rust Belt.png
+|video = Rust_Belt_Platinum_Medal_Route.mp4
+|video_note = Footage taken during [[Update_Logs#1.7alpha|alpha 1.7]]
+|id = Rust_Belt
+}}

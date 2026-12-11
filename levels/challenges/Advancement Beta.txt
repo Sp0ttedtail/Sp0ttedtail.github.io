@@ -1,0 +1,15 @@
+{{Challenge
+|title = Advancement Beta
+|type = advancement
+|difficulty = Insane
+|checkpoints = 9
+|time = 104.000
+|reward = 10 {{Icon|Rank Star|19px}}
+|desc = West of [[Corporations#Tower|GL Tower]]
+|image = Advancement Beta.png
+|video = Advancement_Beta_-_Demo_2.mp4
+|video_note = Footage taken during [[Update_Logs#1.7alpha|alpha 1.7]]
+|id = Advancement_Beta
+|Rank Required: '''10'''
+|Rank Cap: '''+10'''
+}}

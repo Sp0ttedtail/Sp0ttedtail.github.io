@@ -1,0 +1,12 @@
+{{Time Trial
+|title = Vestibule
+|difficulty = Tough
+|desc = East of the [[Recurrences#Cranes|tallest crane]]
+|bronze = 24.000
+|silver = 18.000
+|gold = 14.000
+|platinum = 10.500
+|image = Vestibule.png
+|video = Vestibule_Platinum_Medal_Route.mp4
+|video_note = Footage taken during [[Update Logs#1.73alpha|alpha 1.73]]
+}}

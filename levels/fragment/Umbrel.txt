@@ -1,0 +1,12 @@
+{{Time Trial
+|title = Umbrel
+|difficulty = Insane
+|desc = Southeastern corner of [[Fragment]]
+|bronze = 35.000
+|silver = 31.000
+|gold = 27.000
+|platinum = 23.000
+|image = Umbrel.png
+|video = Umbrel_Platinum_Medal_Route.mp4
+|video_note = Footage taken during [[Update Logs#1.6alpha|alpha 1.6]]
+}}
