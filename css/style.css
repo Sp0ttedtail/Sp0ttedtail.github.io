@@ -161,6 +161,10 @@ main { padding: 2rem clamp(1rem, 4vw, 3rem) 4rem; max-width: 1000px; width: 100%
 .video-guide { width: 100%; }
 .video-frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: #000; }
 .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-launch { position: absolute; inset: 0; display: grid; width: 100%; height: 100%; place-items: center; padding: 0; border: 0; background: #000; cursor: pointer; }
+.video-launch img { position: absolute; width: 100%; height: 100%; object-fit: cover; opacity: 0.8; }
+.video-play { z-index: 1; display: grid; width: 4rem; height: 2.8rem; place-items: center; border-radius: 0.75rem; background: #f03; color: #fff; font-size: 1.5rem; transition: transform 0.18s ease, background-color 0.18s ease; }
+.video-launch:hover .video-play { transform: scale(1.08); background: #d00; }
 .video-caption { margin: 0.35rem 0 0; color: var(--muted); font-size: 0.85rem; }
 
 /* pictures: one big photo, with the map view as a small clickable inset */

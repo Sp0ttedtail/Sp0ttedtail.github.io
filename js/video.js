@@ -4,8 +4,8 @@ const chapters = [
   ['crystal', 52],
   ['genesis', 90],
   ['glass', 130],
-  ['solar', 154],
   ['riser', 174],
+  ['solar', 214],
   ['vestibule', 275],
   ['cardinal', 317],
   ['celsius', 383],
@@ -47,14 +47,39 @@ export function renderVideo(slug, title) {
 
   const start = chapters[index][1];
   const end = chapters[index + 1]?.[1];
-  const params = new URLSearchParams({ start: String(start), rel: '0', playsinline: '1', enablejsapi: '1' });
-  if (typeof location !== 'undefined' && location.origin !== 'null') params.set('origin', location.origin);
-  if (end) params.set('end', String(end));
 
   return `<div class="video-guide">
     <div class="video-frame">
-      <iframe src="https://www.youtube-nocookie.com/embed/${VIDEO_ID}?${params}" title="Video guide for ${escape(title)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <button class="video-launch" type="button" data-start="${start}" data-end="${end || ''}" data-title="${escape(title)}" aria-label="Play video guide for ${escape(title)}">
+        <img src="https://i.ytimg.com/vi/${VIDEO_ID}/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+        <span class="video-play" aria-hidden="true">▶</span>
+      </button>
     </div>
-    <p class="video-caption">Starts at ${formatTimestamp(start)}${end ? ` · stops at ${formatTimestamp(end)}` : ''}</p>
+    <p class="video-caption">Click to load · starts at ${formatTimestamp(start)}${end ? ` · stops at ${formatTimestamp(end)}` : ''}</p>
   </div>`;
+}
+
+export function activateVideos(container) {
+  container.addEventListener('click', (event) => {
+    const button = event.target.closest('.video-launch');
+    if (!button || !container.contains(button)) return;
+
+    const params = new URLSearchParams({
+      start: button.dataset.start,
+      rel: '0',
+      playsinline: '1',
+      enablejsapi: '1',
+      autoplay: '1',
+    });
+    if (typeof location !== 'undefined' && location.origin !== 'null') params.set('origin', location.origin);
+    if (button.dataset.end) params.set('end', button.dataset.end);
+
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube-nocookie.com/embed/${VIDEO_ID}?${params}`;
+    iframe.title = `Video guide for ${button.dataset.title}`;
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+    iframe.allowFullscreen = true;
+    button.replaceWith(iframe);
+  });
 }

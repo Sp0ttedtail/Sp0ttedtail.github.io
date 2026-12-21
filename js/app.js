@@ -1,6 +1,6 @@
 import { parseInfo, formatTime } from './parse.js';
 import { showMap, showMiniMap, mapSlugs } from './map.js';
-import { renderVideo } from './video.js';
+import { activateVideos, renderVideo } from './video.js';
 
 // Images named in trial-info.json (e.g. "image = Crystal.png") are loaded from:
 //  1) /images, if the build saved a copy there (small, fast, same server), otherwise
@@ -379,6 +379,7 @@ async function init() {
     const open = document.body.classList.toggle('menu-open');
     $('#menuBtn').setAttribute('aria-expanded', String(open));
   });
+  activateVideos(view);
   document.addEventListener('pointerover', (e) => {
     const a = e.target.closest?.('a[href^="#/"]');
     if (a) warm(a.getAttribute('href'));
