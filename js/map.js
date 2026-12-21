@@ -1,6 +1,7 @@
 // The map page: every listed trial on a pan-and-zoom picture of the city.
 // Positions come from map/trials.json; everything else comes from levels.json.
 import { formatTime } from './parse.js';
+import { renderVideo } from './video.js';
 
 const slugOf = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -194,6 +195,7 @@ export async function showMap(view, data, wanted) {
         <p>${t.kind === 'trials'
           ? `Platinum ${formatTime(level.info?.times?.platinum)}, gold ${formatTime(level.info?.times?.gold)}`
           : [`${level.info?.checkpoints || t.points.length - 1} checkpoints`, level.info?.timeLimit ? `time limit ${formatTime(level.info.timeLimit)}` : ''].filter(Boolean).join(', ')}</p>
+        ${renderVideo(level.slug, level.name)}
         <a class="btn" href="#/${level.cat.id}/${level.slug}">Open level page</a>`;
       card.querySelector('.map-close').onclick = () => pick(null);
     }

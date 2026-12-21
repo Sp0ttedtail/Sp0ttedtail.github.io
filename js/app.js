@@ -1,5 +1,6 @@
 import { parseInfo, formatTime } from './parse.js';
 import { showMap, showMiniMap, mapSlugs } from './map.js';
+import { renderVideo } from './video.js';
 
 // Images named in trial-info.json (e.g. "image = Crystal.png") are loaded from:
 //  1) /images, if the build saved a copy there (small, fast, same server), otherwise
@@ -169,6 +170,7 @@ function showLevel(category, level) {
   const mini = mapped.has(level.slug)
     ? `<a class="mini-map" id="miniMap" href="#/map/${level.slug}"></a>`
     : '';
+  const video = renderVideo(level.slug, title);
 
   let body;
   if (!info) {
@@ -211,6 +213,7 @@ function showLevel(category, level) {
         ${desc}
       </div>
       ${body}
+      ${video ? `<section class="level-video"><h2>Video guide</h2>${video}</section>` : ''}
       ${copy ? `<div class="actions">${copy}</div>` : ''}
       ${mini}
     </article>`;
